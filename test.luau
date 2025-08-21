@@ -1,0 +1,7 @@
+-- if portal.isSandboxed then
+-- 	portal.bindShortcuts({
+-- 		id = "smile",
+-- 		trigger = "ALT+o",
+-- 		description = "smile",
+-- 	})
+-- end

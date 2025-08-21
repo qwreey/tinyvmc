@@ -1,0 +1,18 @@
+[package]
+name = "tinyvmc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+vmc = "0.5.1"
+mlua = { version = "0.11.2", features = ["luau", "vendored", "async", "send"] }
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
+tokio = { version = "1.47.1", features = ["rt", "macros", "rt-multi-thread"] }
+clap = { version = "4.5.45", features = ["derive"] }
+qwreey-utility-rs = { path = "../qwreey-utility-rs", features = ["mlua-luau", "mlua-send"] }
+futures-util = "0.3.31"
+axum = "0.8.4"
+zbus = "5.9.0"
+ashpd = "0.11.0"
+global-hotkey = "0.7.0"
